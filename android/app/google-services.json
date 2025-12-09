@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "1069650704712",
+    "project_id": "aquatrack-cdd10",
+    "storage_bucket": "aquatrack-cdd10.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1069650704712:android:a55fd37e675ce428b01b7d",
+        "android_client_info": {
+          "package_name": "com.example.aguitec_mobile"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDjU2oz0G3IR88zL2q4_sC3Tqs0LFwYIKQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1069650704712:android:1896c99a6ef35550b01b7d",
+        "android_client_info": {
+          "package_name": "com.example.aquatrack_mobile"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDjU2oz0G3IR88zL2q4_sC3Tqs0LFwYIKQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
